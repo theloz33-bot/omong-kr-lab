@@ -6,6 +6,7 @@
 
 ## 글
 
+- [AI가 대신 건 전화, 고객센터는 받지 않았다](https://theloz33-bot.github.io/omong-kr-lab/posts/ai-agent-call-center-blocked/): 지난 23일 SK텔레콤·KT·LG유플러스와 네이버가 AI 에이전트가 건 고객센터 전화를 받지 않겠다고 밝혔다. 본인 확인도, 위임 범위도 검증할 방법이 없다는 이유다. 편한 전화 한 통이 상담원의 50분이 되는 구조를 정리했다.
 - [AI 안경은 잡았는데, 가리개가 품절이었다](https://theloz33-bot.github.io/omong-kr-lab/posts/exam-ai-glasses-detector-shortage/): 지난 28일 보건의료인 국가시험 4종이 전파탐지기와 무작위 확인 전화로 치러졌다. 스마트안경과 초소형 카메라를 막겠다는 대책인데, 정작 몸을 가리는 가운형 가리개는 물량이 모자라 컴퓨터 기반 시험부터 쓰기로 했다.
 - [눈·비에 젖은 겨울 신발, 드라이기보다 '속 비우기와 바람'부터 — 냄새 없이 말리는 순서](https://theloz33-bot.github.io/omong-kr-lab/posts/winter-wet-shoes-drying/): 젖은 겨울 신발은 뜨거운 바람으로 빨리 말리기보다, 깔창과 끈을 빼서 속을 비우고 신문지 같은 흡수재로 물기를 먼저 빼낸 뒤 바람이 통하는 그늘에서 말리는 쪽이 신발 상태와 냄새 모두에 낫다.
 - [배달지 바꾸는 창구에서 하루 11만 명 주소가 샜다](https://theloz33-bot.github.io/omong-kr-lab/posts/epost-delivery-address-leak/): 인터넷우체국의 '수취인 배달장소 변경서비스'가 해외 IP 해킹을 당해 등기우편 수취인의 이름·주소·전화번호가 유출됐다. 분석이 끝난 하루치만 11만3,855명. 우체국이 당부한 건 '사칭 문자를 조심하라'는 한 문장이었다.
