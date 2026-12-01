@@ -6,7 +6,15 @@
   <atom:link href="https://theloz33-bot.github.io/omong-kr-lab/rss.xml" rel="self" type="application/rss+xml"/>
   <description>겨울철 습도 관리부터 원룸 촬영 세팅, AI 숏폼 외주 체크리스트까지. 직접 해보고 남은 것만 정리하는 생활·크리에이터 정보 블로그입니다.</description>
   <language>ko-KR</language>
-  <lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>AI가 부른 노래가 1위, 트로피 주인은 아직 없다</title>
+    <link>https://theloz33-bot.github.io/omong-kr-lab/posts/ai-vocal-no1-chart-criteria/</link>
+    <guid isPermaLink="true">https://theloz33-bot.github.io/omong-kr-lab/posts/ai-vocal-no1-chart-criteria/</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+    <category>시사 4컷</category>
+    <description>11월 29일 SBS '인기가요' 1위는 생성형 AI로 멜로디와 보컬을 만든 머무르의 곡이었다. 지상파 음악방송에서 AI 활용곡이 1위를 한 첫 사례다. 방송사는 '특정 음원을 뺄 수 없다'고 했고, 가요계는 기준을 요구했다. 정작 그 기준은 아직 없다.</description>
+  </item>
   <item>
     <title>AI는 무조건 준다는데, 창구에는 그런 제도가 없다</title>
     <link>https://theloz33-bot.github.io/omong-kr-lab/posts/ai-invented-welfare-complaint/</link>
