@@ -7,6 +7,7 @@
 ## 글
 
 - [AI가 부른 노래가 1위, 트로피 주인은 아직 없다](https://theloz33-bot.github.io/omong-kr-lab/posts/ai-vocal-no1-chart-criteria/): 11월 29일 SBS '인기가요' 1위는 생성형 AI로 멜로디와 보컬을 만든 머무르의 곡이었다. 지상파 음악방송에서 AI 활용곡이 1위를 한 첫 사례다. 방송사는 '특정 음원을 뺄 수 없다'고 했고, 가요계는 기준을 요구했다. 정작 그 기준은 아직 없다.
+- [눈길 달린 뒤 세차, 광택보다 '하부 염화칼슘'부터 — 겨울 세차 순서](https://theloz33-bot.github.io/omong-kr-lab/posts/winter-car-wash-deicing-salt/): 눈 온 뒤 도로에 뿌리는 제설제는 차 하부와 휠, 문 아래쪽에 남아 녹을 부른다. 겨울 세차는 반짝이는 겉면보다 하부와 틈새를 먼저 헹구고, 물기를 남기지 않고 말리는 순서가 핵심이다.
 - [AI는 무조건 준다는데, 창구에는 그런 제도가 없다](https://theloz33-bot.github.io/omong-kr-lab/posts/ai-invented-welfare-complaint/): AI가 '무조건 드리는 지원금'이라고 답한 것을 믿고 창구에 오면, 그런 제도는 없다. 12월 1일 뉴스1이 전한 행정복지센터·국세청 콜센터의 민원 현장에는 AI가 지어낸 제도를 확인해 주느라 진땀 빼는 사람들이 있었다.
 - [니트 세탁, 줄어들고 보풀 나기 전에 — 라벨 확인부터 눕혀 말리기까지 순서](https://theloz33-bot.github.io/omong-kr-lab/posts/winter-knit-wash-pilling/): 니트가 줄어들고 늘어나는 건 대개 뜨거운 물, 비비는 마찰, 옷걸이 건조 때문이다. 케어 라벨부터 확인하고, 미지근하거나 찬물에 눌러 빨고, 수건으로 물기를 빼서 눕혀 말리는 순서만 지켜도 모양이 오래간다.
 - [AI가 대신 건 전화, 고객센터는 받지 않았다](https://theloz33-bot.github.io/omong-kr-lab/posts/ai-agent-call-center-blocked/): 지난 23일 SK텔레콤·KT·LG유플러스와 네이버가 AI 에이전트가 건 고객센터 전화를 받지 않겠다고 밝혔다. 본인 확인도, 위임 범위도 검증할 방법이 없다는 이유다. 편한 전화 한 통이 상담원의 50분이 되는 구조를 정리했다.
