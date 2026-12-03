@@ -6,6 +6,7 @@
 
 ## 글
 
+- [정년 65세까지 12년, 합의는 1년 8개월 만에 끝났다](https://theloz33-bot.github.io/omong-kr-lab/posts/retirement-age-65-twelve-years/): 1년 8개월을 이야기했지만 노사는 끝내 한 줄에 서지 못했다. 민주당이 중재안을 법안으로 올렸다. 정년은 2029년부터 2년마다 한 살씩 올라 2037년에 65세가 된다. 문제는 그 12년을 누가 어떻게 버티느냐다.
 - [아직도 손으로 편집하고 계신가요? CapCut × ChatGPT 플러그인으로 30분 작업을 3분으로 줄이는 법](https://theloz33-bot.github.io/omong-kr-lab/posts/capcut-chatgpt-plugin-tutorial/): 영상 편집에 30분씩 쓰던 작업을 3분으로 줄이는 실전 워크플로우. CapCut을 ChatGPT에 연결하는 1단계부터 클립 순서 지시, 타임라인 미리보기 확인까지 실제 작업 화면과 함께 정리했습니다.
 - [쌈은 싸졌는데, 싸 먹을 고기가 없다](https://theloz33-bot.github.io/omong-kr-lab/posts/lettuce-cheap-meat-expensive-basket/): 11월 소비자물가는 2.7%로 석 달 연속 2%대를 지켰다. 그런데 이 숫자를 끌어내린 건 채소값이고, 밥상의 단백질은 반대로 올랐다. 상추는 27.7% 내렸는데 국산 쇠고기는 9.3% 올랐다.
 - [귤 한 박스, 상하기 전에 — 맛보다 '골라내기와 펼쳐 두기'부터 보관 순서](https://theloz33-bot.github.io/omong-kr-lab/posts/winter-tangerine-box-storage/): 귤을 박스째 사 두면 아래쪽부터 무르고 곰팡이가 번지기 쉽다. 받자마자 꺼내 상한 것을 골라내고, 눌리지 않게 펼쳐 서늘한 곳에 두는 순서만 지켜도 끝까지 먹는 귤이 늘어난다.
