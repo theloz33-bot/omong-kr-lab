@@ -6,6 +6,7 @@
 
 ## 글
 
+- [쌈은 싸졌는데, 싸 먹을 고기가 없다](https://theloz33-bot.github.io/omong-kr-lab/posts/lettuce-cheap-meat-expensive-basket/): 11월 소비자물가는 2.7%로 석 달 연속 2%대를 지켰다. 그런데 이 숫자를 끌어내린 건 채소값이고, 밥상의 단백질은 반대로 올랐다. 상추는 27.7% 내렸는데 국산 쇠고기는 9.3% 올랐다.
 - [AI가 부른 노래가 1위, 트로피 주인은 아직 없다](https://theloz33-bot.github.io/omong-kr-lab/posts/ai-vocal-no1-chart-criteria/): 11월 29일 SBS '인기가요' 1위는 생성형 AI로 멜로디와 보컬을 만든 머무르의 곡이었다. 지상파 음악방송에서 AI 활용곡이 1위를 한 첫 사례다. 방송사는 '특정 음원을 뺄 수 없다'고 했고, 가요계는 기준을 요구했다. 정작 그 기준은 아직 없다.
 - [눈길 달린 뒤 세차, 광택보다 '하부 염화칼슘'부터 — 겨울 세차 순서](https://theloz33-bot.github.io/omong-kr-lab/posts/winter-car-wash-deicing-salt/): 눈 온 뒤 도로에 뿌리는 제설제는 차 하부와 휠, 문 아래쪽에 남아 녹을 부른다. 겨울 세차는 반짝이는 겉면보다 하부와 틈새를 먼저 헹구고, 물기를 남기지 않고 말리는 순서가 핵심이다.
 - [AI는 무조건 준다는데, 창구에는 그런 제도가 없다](https://theloz33-bot.github.io/omong-kr-lab/posts/ai-invented-welfare-complaint/): AI가 '무조건 드리는 지원금'이라고 답한 것을 믿고 창구에 오면, 그런 제도는 없다. 12월 1일 뉴스1이 전한 행정복지센터·국세청 콜센터의 민원 현장에는 AI가 지어낸 제도를 확인해 주느라 진땀 빼는 사람들이 있었다.
