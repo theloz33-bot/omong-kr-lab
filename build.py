@@ -925,6 +925,7 @@ def build() -> int:
     <p class="meta"><time datetime="{post['date']}">{fmt_date(post['date'])}</time> · {post['chars']:,}자 · 읽는 데 {post['reading']}분</p>
   </header>
   {toc_html}
+  {f'<div class="post-video"><video controls playsinline preload="metadata" poster="{escape(post["meta"].get("video_poster", ""))}"><source src="{escape(post["meta"]["video"])}" type="video/mp4"></video></div>' if post["meta"].get("video") else ""}
   <div class="prose">
     {post['html']}
   </div>

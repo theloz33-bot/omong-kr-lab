@@ -402,3 +402,15 @@ ul.side-links a:hover { color: var(--accent); }
   font-size: 0.875rem;
   color: var(--muted, #6b7280);
 }
+
+.post-video {
+  margin: 1.25rem 0 1.75rem;
+  display: flex;
+  justify-content: center;
+}
+.post-video video {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 12px;
+  background: #000;
+}

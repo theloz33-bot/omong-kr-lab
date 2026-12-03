@@ -10,6 +10,8 @@ coupang: []
 store: false
 featured: false
 image: "/omong-kr-lab/assets/capcut-chatgpt-2026.png"
+video: "/omong-kr-lab/assets/capcut-chatgpt-demo.mp4"
+video_poster: "/omong-kr-lab/assets/capcut-chatgpt-demo-poster.jpg"
 ---
 
 ![ChatGPT 대화창에서 CapCut 영상 편집 타임라인으로 자연스럽게 이어지는 CapCut × ChatGPT 플러그인 워크플로우 일러스트](/omong-kr-lab/assets/capcut-chatgpt-2026.png)
@@ -22,12 +24,7 @@ image: "/omong-kr-lab/assets/capcut-chatgpt-2026.png"
 
 ## 실제 작업 과정 시연 영상 (57초)
 
-아래 영상에서 `01 CapCut 연결`부터 `02 프롬프트 입력(지유씨 클립 이어붙이기)`, `03 자동 편집`까지 실제 작업 화면을 바로 확인할 수 있다.
-
-<video controls playsinline preload="metadata" poster="/omong-kr-lab/assets/capcut-chatgpt-demo-poster.jpg" style="width:100%;max-width:420px;border-radius:12px;display:block;margin:1.5rem auto;">
-  <source src="/omong-kr-lab/assets/capcut-chatgpt-demo.mp4" type="video/mp4">
-  브라우저가 동영상 재생을 지원하지 않습니다. <a href="/omong-kr-lab/assets/capcut-chatgpt-demo.mp4">영상 직접 열기</a>
-</video>
+상단 플레이어에서 `01 CapCut 연결`부터 `02 프롬프트 입력(지유씨 클립 이어붙이기)`, `03 자동 편집`까지 실제 작업 화면을 바로 확인할 수 있다.
 
 ## 한눈에 보는 CapCut × ChatGPT 작업 흐름
 
