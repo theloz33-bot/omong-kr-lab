@@ -20,6 +20,15 @@ image: "/omong-kr-lab/assets/capcut-chatgpt-2026.png"
 
 **CapCut × ChatGPT 플러그인**은 이 과정을 하나의 대화로 묶어 준다. ChatGPT에 두 클립을 어떤 순서로 이어 붙일지 말로 적기만 하면, CapCut 플러그인이 자동으로 편집 초안을 만들어 준다. 체감상 **30분 걸리던 초안 편집이 3분 안팎으로 줄어드는** 효율이다.
 
+## 실제 작업 과정 시연 영상 (57초)
+
+아래 영상에서 `01 CapCut 연결`부터 `02 프롬프트 입력(지유씨 클립 이어붙이기)`, `03 자동 편집`까지 실제 작업 화면을 바로 확인할 수 있다.
+
+<video controls playsinline preload="metadata" poster="/omong-kr-lab/assets/capcut-chatgpt-demo-poster.jpg" style="width:100%;max-width:420px;border-radius:12px;display:block;margin:1.5rem auto;">
+  <source src="/omong-kr-lab/assets/capcut-chatgpt-demo.mp4" type="video/mp4">
+  브라우저가 동영상 재생을 지원하지 않습니다. <a href="/omong-kr-lab/assets/capcut-chatgpt-demo.mp4">영상 직접 열기</a>
+</video>
+
 ## 한눈에 보는 CapCut × ChatGPT 작업 흐름
 
 | 단계 | 작업 내용 | 핵심 포인트 |
