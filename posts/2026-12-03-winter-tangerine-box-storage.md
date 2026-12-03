@@ -1,0 +1,1 @@
+$file:/workspace/omong_blog/omong-kr-lab/posts/2026-12-03-winter-tangerine-box-storage.md
