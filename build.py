@@ -933,6 +933,17 @@ def build() -> int:
   {cpa_box(post, ctx)}
   {hire_strip(ctx)}
   {related_html}
+  <section class="post-comments" aria-label="댓글">
+    <h2 class="comments-title">댓글</h2>
+    <p class="comments-note">GitHub 계정으로 로그인해 의견을 남길 수 있습니다.</p>
+    <script src="https://utteranc.es/client.js"
+            repo="theloz33-bot/omong-kr-lab"
+            issue-term="pathname"
+            label="comment"
+            theme="github-light"
+            crossorigin="anonymous"
+            async></script>
+  </section>
   <p class="post-foot"><a href="{base}">글 전체 보기</a></p>
 </article>"""
 
