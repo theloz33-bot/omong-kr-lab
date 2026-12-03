@@ -3,8 +3,8 @@ title: "아직도 손으로 편집하고 계신가요? CapCut × ChatGPT 플러�
 slug: "capcut-chatgpt-plugin-tutorial"
 date: "2026-12-03"
 category: "ai-production"
-excerpt: "영상 편집에 30분씩 쓰던 작업을 3분으로 줄일 수 있다면 어떨까요. ChatGPT와 CapCut을 하나의 대화형 워크플로우로 묶어 주는 CapCut × ChatGPT 플러그인 사용법과 3단계 튜토리얼을 정리했습니다."
-description: "CapCut × ChatGPT 플러그인으로 아이디어 브레인스토밍부터 AI 이미지·영상 생성, 자동 편집, 재사용 가능한 Skill 저장까지 한 번에 끝내는 3단계 튜토리얼."
+excerpt: "영상 편집에 30분씩 쓰던 작업을 3분으로 줄일 수 있다면 어떨까요. ChatGPT와 CapCut을 하나의 대화형 워크플로우로 묶어 주는 CapCut × ChatGPT 플러그인의 설치부터 자동 편집까지 단계별 화면과 함께 정리했습니다."
+description: "CapCut × ChatGPT 플러그인으로 아이디어 브레인스토밍부터 AI 이미지·영상 생성, 자동 편집, 재사용 가능한 Skill 저장까지 한 번에 끝내는 단계별 화면 튜토리얼."
 tags: ["CapCutDidThat", "CapCutWeb", "ChatGPT", "AIContentCreation", "AIVideoEditing", "AIVideo", "CreatorTools"]
 coupang: []
 store: false
@@ -28,31 +28,40 @@ image: "/omong-kr-lab/assets/capcut-chatgpt-2026.png"
 - **편집 가능한 CapCut 초안 제공**: 지원되는 편집 워크플로우에서는 완성본만 뱉고 끝나는 것이 아니라, 직접 열어 세밀하게 다듬을 수 있는 CapCut 초안으로 이어진다.
 - **재사용 가능한 Skill(스킬) 저장**: 자주 쓰는 스타일, 컷 호흡, 자막 톤을 한 번 맞춰 두면 내 선호를 Skill로 저장해 다음 프로젝트에서 매번 같은 지시를 반복하지 않아도 된다.
 
-## 3단계로 바로 시작하는 CapCut × ChatGPT 튜토리얼
+## 단계별 화면으로 따라 하는 CapCut × ChatGPT 튜토리얼
 
 | 단계 | 무엇을 하나요? | 핵심 포인트 |
 | --- | --- | --- |
-| 1단계 | CapCut × ChatGPT 공식 페이지 접속 | 플러그인 연동 안내와 시작 프롬프트 확인 |
-| 2단계 | 프롬프트 복사 후 ChatGPT 데스크톱 앱 전송 | Codex 또는 ChatGPT Work mode 사용 |
-| 3단계 | 대화로 생성·편집·초안 다듬기 | 필요한 부분만 말로 수정하고 CapCut에서 마무리 |
+| 1단계 | CapCut × ChatGPT 공식 페이지 접속 | 설치용 프롬프트 복사(`Copy`) |
+| 2단계 | ChatGPT 데스크톱 앱(Codex 모드) 전송 | 플러그인 설치 및 계정 권한 연결 |
+| 3단계 | 대화로 영상 길이·스타일 설정 | 10초/30초/60초 포맷과 비주얼 톤 선택 |
+| 4단계 | 템플릿 추천 및 자동 편집 초안 완성 | 대화 수정 후 CapCut 타임라인에서 마무리 |
 
-### 1단계: 공식 페이지에서 시작하기
+### 1단계: 공식 페이지에서 설치 프롬프트 복사하기
 
-먼저 [CapCut × ChatGPT 플러그인 안내 페이지](https://www.capcut.com/tools/capcut-x-codex?preview_id=7680487312291168273?utm_source=twitter&utm_medium=social)로 이동한다. 이 페이지에서 플러그인 연결에 필요한 기본 안내와 시작 프롬프트를 바로 확인할 수 있다.
+먼저 [CapCut × ChatGPT 플러그인 공식 페이지](https://www.capcut.com/tools/capcut-x-codex?preview_id=7680487312291168273?utm_source=twitter&utm_medium=social)로 이동한다. 화면 중앙에 있는 설치 안내 박스에서 `Copy` 버튼을 누르면 ChatGPT 데스크톱 앱에 바로 붙여넣을 수 있는 전용 프롬프트가 복사된다.
 
-### 2단계: 프롬프트를 ChatGPT 데스크톱 앱으로 보내기
+![CapCut × ChatGPT 공식 안내 페이지에서 설치 프롬프트를 복사하는 화면](/omong-kr-lab/assets/capcut-step1-prompt.png)
 
-안내된 프롬프트를 복사한 뒤 **ChatGPT 데스크톱 앱**을 열어 **Codex** 또는 **ChatGPT Work mode**로 전송한다. 별도의 복잡한 세팅 없이 평소 대화하듯이 내가 가진 아이디어나 영상 소재를 함께 던져 주면 된다.
+### 2단계: ChatGPT 데스크톱 앱(Codex)에서 플러그인 연결하기
 
-### 3단계: 하나의 워크플로우로 제작·편집하기
+**ChatGPT 데스크톱 앱**을 열어 **Codex** 또는 **ChatGPT Work mode**로 전환한 뒤, 방금 복사한 프롬프트를 그대로 붙여넣어 전송한다. 그러면 ChatGPT가 알아서 `CapCut` 플러그인 설치와 권한 인증(`capcut_creation`)을 차례대로 마친다.
 
-이제 대화를 이어 가며 영상을 만든다. 실제 제작 흐름은 다음 다섯 단계로 매끄럽게 연결된다.
+![ChatGPT Codex 모드에 프롬프트를 입력해 CapCut 플러그인 설치와 권한 인증을 완료한 화면](/omong-kr-lab/assets/capcut-step2-install.png)
 
-1. **브레인스토밍**: ChatGPT와 영상 콘셉트, 오프닝 후킹 문구, 장면 구성을 잡는다.
-2. **AI 이미지·영상 생성**: 필요한 컷이나 배경 비주얼을 CapCut 생성 기능으로 바로 뽑아낸다.
-3. **크리에이티브 소재 편집**: CapCut의 템플릿, 자막, 전환 효과 등 크리에이티브 소재를 입혀 자동 편집을 진행한다.
-4. **대화로 결과 다듬기**: "오프닝 템포를 더 빠르게 해 줘", "핵심 문구를 강조해 줘"처럼 대화를 통해 수정한다.
-5. **Skill로 저장**: 마음에 든 편집 패턴과 선호 설정을 Skill로 저장해 다음 영상 제작 시간을 더 단축한다.
+### 3단계: 대화로 영상 규격과 비주얼 스타일 고르기
+
+설치가 끝나면 새 작업 창을 열고 만들고 싶은 영상 주제를 자연어로 적으면 된다. 그러면 아래 화면처럼 **영상 길이(10초·30초·60초)**와 **비주얼 스타일(시네마틱·애니메이션 등)**, 꼭 들어가야 할 문구를 버튼으로 바로 고를 수 있는 입력 카드가 뜬다. 복잡한 편집 세팅 없이 클릭 몇 번과 짧은 설명만으로 기획이 끝난다.
+
+![ChatGPT 화면 안에서 CapCut 플러그인이 영상 길이와 비주얼 스타일 옵션을 제안해 선택하는 과정](/omong-kr-lab/assets/capcut-step3-spec.png)
+
+### 4단계: 템플릿 매칭과 자동 편집 초안 완성하기
+
+원하는 조건을 선택하거나 기존 클립을 올리면, CapCut 플러그인이 영상 분위기를 분석해 어울리는 템플릿과 컷 구성을 바로 제안한다. 여기서 마음에 드는 템플릿을 고르면 AI가 자막·전환 효과·음악까지 얹은 **편집 가능한 CapCut 초안**을 만들어 주며, 이후 "오프닝 템포를 더 빠르게 해 줘"처럼 대화로 다듬거나 CapCut 에디터에서 직접 세밀하게 손볼 수 있다.
+
+![CapCut 플러그인이 영상 스타일을 분석해 1분 프로모션 영상용 템플릿 후보를 바로 보여 주는 화면](/omong-kr-lab/assets/capcut-step4-template.png)
+
+마음에 든 편집 패턴과 자막 톤은 **Skill**로 저장해 둘 수 있어, 다음 영상을 만들 때는 같은 설명을 반복하지 않아도 된다.
 
 ## 직접 써 보면 체감되는 효율 차이
 
