@@ -53,11 +53,11 @@ featured: false
 ## 5. 놓는 위치와 습도
 
 - 사람 얼굴이나 침대 머리맡을 향해 바로 뿜지 않게 둔다.
-- 벽이나 창 바로 앞에 두면 그 부분에 물기가 맺혀 [결로·곰팡이](/omong-kr-lab/posts/winter-condensation-mold-dew-point/)로 이어지기 쉽다.
+- 벽이나 창 바로 앞에 두면 그 부분에 물기가 맺혀 [결로·곰팡이](/posts/winter-condensation-mold-dew-point/)로 이어지기 쉽다.
 - 바닥보다 약간 높은 평평한 곳에 둔다.
 - 창에 물방울이 맺히기 시작하면 가습을 줄이거나 환기할 신호다.
 
-적정 습도와 가습기 고르는 기준은 [겨울철 실내 습도 글](/omong-kr-lab/posts/winter-indoor-humidity-humidifier-guide/)에 정리해 두었다. 습도가 너무 낮으면 [정전기](/omong-kr-lab/posts/winter-static-electricity-humidity-fabric/)도 심해진다.
+적정 습도와 가습기 고르는 기준은 [겨울철 실내 습도 글](/posts/winter-indoor-humidity-humidifier-guide/)에 정리해 두었다. 습도가 너무 낮으면 [정전기](/posts/winter-static-electricity-humidity-fabric/)도 심해진다.
 
 ## 가습기는 매일 물을 갈아야 하나요?
 

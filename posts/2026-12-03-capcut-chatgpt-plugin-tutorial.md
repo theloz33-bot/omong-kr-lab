@@ -9,12 +9,12 @@ tags: ["CapCutDidThat", "CapCutWeb", "ChatGPT", "ChatGPT_Partner", "CapCutKR2026
 coupang: []
 store: false
 featured: false
-image: "/omong-kr-lab/assets/capcut-chatgpt-2026.png"
-video: "/omong-kr-lab/assets/capcut-chatgpt-demo.mp4"
-video_poster: "/omong-kr-lab/assets/capcut-chatgpt-demo-poster.jpg"
+image: "/assets/capcut-chatgpt-2026.png"
+video: "/assets/capcut-chatgpt-demo.mp4"
+video_poster: "/assets/capcut-chatgpt-demo-poster.jpg"
 ---
 
-![ChatGPT 대화창에서 CapCut 영상 편집 타임라인으로 자연스럽게 이어지는 CapCut × ChatGPT 플러그인 워크플로우 일러스트](/omong-kr-lab/assets/capcut-chatgpt-2026.png)
+![ChatGPT 대화창에서 CapCut 영상 편집 타임라인으로 자연스럽게 이어지는 CapCut × ChatGPT 플러그인 워크플로우 일러스트](/assets/capcut-chatgpt-2026.png)
 
 ## 아직도 손으로 편집하고 계신가요?
 
@@ -38,17 +38,17 @@ video_poster: "/omong-kr-lab/assets/capcut-chatgpt-demo-poster.jpg"
 
 먼저 [CapCut × ChatGPT 플러그인 공식 페이지](https://www.capcut.com/tools/capcut-x-codex?preview_id=7680487312291168273?utm_source=twitter&utm_medium=social)에서 설치용 프롬프트를 복사한다. 화면의 `Copy` 버튼만 누르면 바로 복사된다.
 
-![CapCut × ChatGPT 공식 안내 페이지에서 설치 프롬프트를 복사하는 화면](/omong-kr-lab/assets/capcut-step1-prompt.png)
+![CapCut × ChatGPT 공식 안내 페이지에서 설치 프롬프트를 복사하는 화면](/assets/capcut-step1-prompt.png)
 
 복사한 프롬프트를 **ChatGPT 데스크톱 앱**(Codex 또는 Work mode)에 붙여넣으면, **"CapCut을 ChatGPT에 연결"** 안내와 함께 플러그인 설치 및 권한 인증(`capcut_creation`)이 진행된다. 여기서 계정 정보 액세스, 미디어 업로드, 프로젝트 만들기 및 편집, 보유 크레딧 사용 권한을 허용하면 바로 준비가 끝난다.
 
-![ChatGPT Codex 모드에 프롬프트를 입력해 CapCut 플러그인 설치와 권한 인증을 완료한 화면](/omong-kr-lab/assets/capcut-step2-install-ko.png)
+![ChatGPT Codex 모드에 프롬프트를 입력해 CapCut 플러그인 설치와 권한 인증을 완료한 화면](/assets/capcut-step2-install-ko.png)
 
 ## 02. 요청 입력: 클립 순서와 영상 스타일 지정하기
 
 연결이 끝나면 새 작업 창을 열고, 보유한 영상 클립을 어떤 순서로 이어 붙이고 싶은지 자연어로 적는다. 예를 들어 첫 번째 클립과 두 번째 클립을 한 편의 스토리로 연결해 달라고 요청하면, 아래 화면처럼 **영상 길이(10초·30초·60초)**와 **비주얼 스타일**, 꼭 들어가야 할 문구를 선택할 수 있는 카드가 뜬다.
 
-![ChatGPT 화면 안에서 CapCut 플러그인이 영상 길이와 비주얼 스타일 옵션을 제안해 선택하는 과정](/omong-kr-lab/assets/capcut-step3-spec-ko.png)
+![ChatGPT 화면 안에서 CapCut 플러그인이 영상 길이와 비주얼 스타일 옵션을 제안해 선택하는 과정](/assets/capcut-step3-spec-ko.png)
 
 복잡한 타임라인 조작 없이, 원하는 컷 순서와 분위기만 말로 전달하면 CapCut 플러그인이 작업을 시작한다.
 
@@ -56,7 +56,7 @@ video_poster: "/omong-kr-lab/assets/capcut-chatgpt-demo-poster.jpg"
 
 요청을 입력하고 잠시 기다리면 CapCut 플러그인이 클립 스타일을 분석해 어울리는 템플릿과 컷 구성을 바로 제안하고, **편집 가능한 CapCut 초안**을 생성한다.
 
-![CapCut 플러그인이 영상 스타일을 분석해 1분 프로모션 영상용 템플릿 후보를 바로 보여 주는 화면](/omong-kr-lab/assets/capcut-step4-template-ko.png)
+![CapCut 플러그인이 영상 스타일을 분석해 1분 프로모션 영상용 템플릿 후보를 바로 보여 주는 화면](/assets/capcut-step4-template-ko.png)
 
 완성된 초안은 CapCut 타임라인에서 바로 재생해 볼 수 있다. 미리보기 단계에서 특히 편리한 점은 두 가지다.
 

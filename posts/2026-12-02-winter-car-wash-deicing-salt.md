@@ -58,8 +58,8 @@ featured: false
 ## 5. 세차 사이에 해 둘 것
 
 - **눈길을 달린 날은 휠과 문 아래쪽만이라도 물로 헹군다.**
-- **실내 매트를 꺼내 말린다.** 신발에 묻어 들어온 눈과 제설제가 매트에 남는다. 신발 자체는 [젖은 겨울 신발 말리는 순서](/omong-kr-lab/posts/winter-wet-shoes-drying/)를 참고하자.
-- **추운 날 오래 세워 둔다면** [겨울 배터리 방전 줄이는 글](/omong-kr-lab/posts/winter-car-battery-dashcam-drain/)도 함께 확인해 두면 좋다.
+- **실내 매트를 꺼내 말린다.** 신발에 묻어 들어온 눈과 제설제가 매트에 남는다. 신발 자체는 [젖은 겨울 신발 말리는 순서](/posts/winter-wet-shoes-drying/)를 참고하자.
+- **추운 날 오래 세워 둔다면** [겨울 배터리 방전 줄이는 글](/posts/winter-car-battery-dashcam-drain/)도 함께 확인해 두면 좋다.
 
 ## 겨울 세차 체크리스트
 

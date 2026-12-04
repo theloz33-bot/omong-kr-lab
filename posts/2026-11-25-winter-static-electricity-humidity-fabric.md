@@ -17,7 +17,7 @@ featured: false
 
 습한 공기에서는 옷과 피부, 물건 표면에 아주 얇은 수분막이 생기고, 이 막을 타고 전하가 조금씩 새어 나간다. 겨울에는 바깥 공기가 차고 건조한 데다 난방까지 하면서 실내 습도가 더 떨어진다. 전하가 빠져나갈 길이 줄어드니 같은 행동을 해도 몸에 더 많이 쌓인다.
 
-[실내 습도 글](/omong-kr-lab/posts/winter-indoor-humidity-humidifier-guide/)에서 정리한 40~60%는 정전기에도 그대로 쓸 수 있는 기준이다. 습도계를 하나 두고 아침·저녁 숫자를 보면, 따끔한 날과 습도가 낮은 날이 얼마나 겹치는지 금방 보인다. 다만 창이 찬 집이라면 [결로 글](/omong-kr-lab/posts/winter-condensation-mold-dew-point/)처럼 범위의 위쪽까지 올리기 전에 벽 온도를 먼저 확인한다.
+[실내 습도 글](/posts/winter-indoor-humidity-humidifier-guide/)에서 정리한 40~60%는 정전기에도 그대로 쓸 수 있는 기준이다. 습도계를 하나 두고 아침·저녁 숫자를 보면, 따끔한 날과 습도가 낮은 날이 얼마나 겹치는지 금방 보인다. 다만 창이 찬 집이라면 [결로 글](/posts/winter-condensation-mold-dew-point/)처럼 범위의 위쪽까지 올리기 전에 벽 온도를 먼저 확인한다.
 
 ## 1. 옷 조합 바꾸기 — 비벼지는 짝이 문제
 

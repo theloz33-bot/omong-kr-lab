@@ -20,4 +20,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://theloz33-bot.github.io/omong-kr-lab/sitemap.xml
+Sitemap: https://blog.omongstudio.com/sitemap.xml

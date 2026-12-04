@@ -1,7 +1,7 @@
 # 오몽 라이프 & AI 연구소 (omong-kr-lab)
 
 생활 정보와 AI 제작을 다루는 한국어 정적 매거진 블로그입니다. 의존성 없이 파이썬 표준 라이브러리만으로 빌드합니다.
-라이브: https://theloz33-bot.github.io/omong-kr-lab/
+라이브: https://blog.omongstudio.com/  (GitHub Pages `theloz33-bot/omong-kr-lab` main /docs, 커스텀 도메인 `blog.omongstudio.com`)
 
 ## 구조
 
@@ -17,6 +17,8 @@ static/             CSS·파비콘 → docs/assets/
 tools/audit.py      발행 전 감사
 deploy.sh           빌드·감사·커밋·푸시
 docs/               빌드 산출물 (GitHub Pages main /docs)
+docs/CNAME          빌드마다 자동 생성 — blog.omongstudio.com
+docs/ads.txt        adsense_client 가 채워지면 자동 생성
 ```
 
 ## 제작 의뢰 페이지와 띠

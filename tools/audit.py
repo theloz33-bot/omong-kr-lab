@@ -86,12 +86,13 @@ class Balance(HTMLParser):
             self.errors.append(f"unmatched </{tag}>")
 
 
-def resolve(href: str, page: Path, base_path: str) -> Path | None:
+def resolve(href: str, page: Path, base_path: str, base_origin: str) -> Path | None:
     if href.startswith(("#", "mailto:", "tel:", "javascript:", "data:")):
         return None
     parsed = urlparse(href)
     if parsed.scheme in ("http", "https"):
-        if not href.startswith("https://theloz33-bot.github.io"):
+        # 자기 도메인(site.json base_url)만 내부 링크로 검사합니다.
+        if f"{parsed.scheme}://{parsed.netloc}" != base_origin:
             return None
         path = parsed.path
     else:
@@ -104,13 +105,12 @@ def resolve(href: str, page: Path, base_path: str) -> Path | None:
                 target = target / "index.html"
             return target
 
-    if not path.startswith(base_path):
-        # 같은 도메인의 다른 사이트(루트 허브, 영문 저널)는 이 저장소 밖이므로 외부 링크로 둡니다.
-        if path in ("", "/") or path.startswith(("/about/", "/privacy/", "/contact/",
-                                                "/disclosure/", "/omong-studio-journal/")):
+    if base_path == "/":
+        rel = path.lstrip("/")
+    else:
+        if not path.startswith(base_path):
             return None
-        return Path("/outside-site-base")
-    rel = path[len(base_path):]
+        rel = path[len(base_path):]
     target = (DOCS / rel).resolve()
     if rel == "" or rel.endswith("/") or target.is_dir():
         target = target / "index.html"
@@ -126,6 +126,7 @@ def main() -> int:
     kmong = json.loads((DATA / "kmong.json").read_text(encoding="utf-8"))
     cpa = json.loads((DATA / "cpa.json").read_text(encoding="utf-8"))
     base_path = site["base_path"]
+    base_origin = "{0}://{1}".format(*urlparse(site["base_url"])[:2])
     disclosure = coupang["disclosure"]
 
     pages = sorted(DOCS.rglob("*.html"))
@@ -135,11 +136,18 @@ def main() -> int:
     if len(list((DOCS / "posts").glob("*/index.html"))) < 3:
         failures.append("발행된 글이 3편 미만입니다")
 
+    cname = DOCS / "CNAME"
+    expected_host = urlparse(site["base_url"]).netloc
+    if not cname.exists():
+        failures.append("docs/CNAME 이 없습니다 — GitHub Pages 커스텀 도메인이 풀립니다")
+    elif cname.read_text(encoding="utf-8").strip() != expected_host:
+        failures.append(f"docs/CNAME 이 base_url 과 다릅니다: {cname.read_text(encoding='utf-8').strip()!r} != {expected_host!r}")
+
     for page in pages:
         text = page.read_text(encoding="utf-8")
 
         for href in re.findall(r'(?:href|src)="([^"]+)"', text):
-            target = resolve(href, page, base_path)
+            target = resolve(href, page, base_path, base_origin)
             if target is None:
                 continue
             if not target.exists():

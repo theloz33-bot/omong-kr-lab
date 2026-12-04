@@ -841,6 +841,8 @@ def build() -> int:
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
+    # GitHub Pages 커스텀 도메인 — docs/ 를 매번 새로 만들기 때문에 CNAME 도 매번 다시 씁니다.
+    (OUT / "CNAME").write_text(urlparse(site["base_url"]).netloc + "\n", encoding="utf-8")
 
     base_html = read_template("base.html")
     base = site["base_path"]
@@ -853,6 +855,7 @@ def build() -> int:
         if not re.fullmatch(r"ca-pub-\d{16}", client):
             raise SystemExit(f"adsense_client 값이 형식과 다릅니다: {client!r} (ca-pub-XXXXXXXXXXXXXXXX)")
         adsense = (
+            f'<meta name="google-adsense-account" content="{client}">\n'
             f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={client}" '
             'crossorigin="anonymous"></script>'
         )
@@ -888,6 +891,10 @@ def build() -> int:
         target = OUT / rel
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(text, encoding="utf-8")
+
+    # AdSense ads.txt — adsense_client 가 채워졌을 때만 생성합니다.
+    if client:
+        write("ads.txt", f"google.com, {client.removeprefix('ca-')}, DIRECT, f08c47fec0942fa0\n")
 
     # ---- 글
     for post in posts:

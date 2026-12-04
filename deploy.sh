@@ -14,4 +14,4 @@ if git diff --cached --quiet; then
 fi
 git commit -m "${1:-글 업데이트}"
 git push origin HEAD:main
-echo "푸시 완료. 1분 뒤 확인: https://theloz33-bot.github.io/omong-kr-lab/"
+echo "푸시 완료. 1분 뒤 확인: https://blog.omongstudio.com/"

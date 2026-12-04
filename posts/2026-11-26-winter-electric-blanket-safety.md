@@ -51,7 +51,7 @@ featured: false
 
 ## 4. 전기요금은 '켜 둔 시간'이 결정한다
 
-전기장판은 소비전력이 큰 편은 아니지만, 켜 둔 시간만큼 쌓인다. 내 제품이 얼마나 쓰는지는 라벨의 소비전력(W)에 사용 시간을 곱하면 된다. 계산 방법은 [전기 난방기기 요금 글](/omong-kr-lab/posts/winter-electric-heating-cost-calc/)에 정리해 두었다. 방 전체 공기를 데우는 난방과 함께 쓴다면, 창으로 새는 열부터 막는 [단열 순서](/omong-kr-lab/posts/winter-heating-insulation-checklist/)를 먼저 해 두는 게 효과가 크다.
+전기장판은 소비전력이 큰 편은 아니지만, 켜 둔 시간만큼 쌓인다. 내 제품이 얼마나 쓰는지는 라벨의 소비전력(W)에 사용 시간을 곱하면 된다. 계산 방법은 [전기 난방기기 요금 글](/posts/winter-electric-heating-cost-calc/)에 정리해 두었다. 방 전체 공기를 데우는 난방과 함께 쓴다면, 창으로 새는 열부터 막는 [단열 순서](/posts/winter-heating-insulation-checklist/)를 먼저 해 두는 게 효과가 크다.
 
 ## 5. 봄에 넣을 때가 다음 겨울을 정한다
 
