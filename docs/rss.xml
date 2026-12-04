@@ -6,7 +6,15 @@
   <atom:link href="https://blog.omongstudio.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>겨울철 습도 관리부터 원룸 촬영 세팅, AI 숏폼 외주 체크리스트까지. 직접 해보고 남은 것만 정리하는 생활·크리에이터 정보 블로그입니다.</description>
   <language>ko-KR</language>
-  <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>AI가 금을 녹였다, 비트코인 하루 10.7% 폭락</title>
+    <link>https://blog.omongstudio.com/posts/ai-crypto-decryption-shock-bitcoin-crash/</link>
+    <guid isPermaLink="true">https://blog.omongstudio.com/posts/ai-crypto-decryption-shock-bitcoin-crash/</guid>
+    <pubDate>Sat, 05 Dec 2026 09:00:00 +0900</pubDate>
+    <category>시사 4컷</category>
+    <description>디지털 금이라던 비트코인이 하루 만에 10.7% 빠졌다. 원인은 해킹이 아니라 '해킹이 가능해질지 모른다'는 경고였다. 미국 정부와 빅테크 8곳이 같은 날 같은 말을 했고, 시장은 먼저 팔았다.</description>
+  </item>
   <item>
     <title>정년 65세까지 12년, 합의는 1년 8개월 만에 끝났다</title>
     <link>https://blog.omongstudio.com/posts/retirement-age-65-twelve-years/</link>

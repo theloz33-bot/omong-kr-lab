@@ -6,6 +6,7 @@
 
 ## 글
 
+- [AI가 금을 녹였다, 비트코인 하루 10.7% 폭락](https://blog.omongstudio.com/posts/ai-crypto-decryption-shock-bitcoin-crash/): 디지털 금이라던 비트코인이 하루 만에 10.7% 빠졌다. 원인은 해킹이 아니라 '해킹이 가능해질지 모른다'는 경고였다. 미국 정부와 빅테크 8곳이 같은 날 같은 말을 했고, 시장은 먼저 팔았다.
 - [정년 65세까지 12년, 합의는 1년 8개월 만에 끝났다](https://blog.omongstudio.com/posts/retirement-age-65-twelve-years/): 1년 8개월을 이야기했지만 노사는 끝내 한 줄에 서지 못했다. 민주당이 중재안을 법안으로 올렸다. 정년은 2029년부터 2년마다 한 살씩 올라 2037년에 65세가 된다. 문제는 그 12년을 누가 어떻게 버티느냐다.
 - [겨울 아침 앞유리 성에, 뜨거운 물보다 '시동과 송풍 방향'부터 — 성에·김서림 없애는 순서](https://blog.omongstudio.com/posts/winter-windshield-frost-defog/): 겨울 아침 앞유리 성에는 뜨거운 물을 붓기보다 시동을 걸고 송풍을 앞유리로 돌린 뒤 녹는 만큼 긁어내는 순서가 안전하다. 실내 김서림은 외기 유입과 에어컨 제습으로 잡는다.
 - [아직도 손으로 편집하고 계신가요? CapCut × ChatGPT 플러그인으로 30분 작업을 3분으로 줄이는 법](https://blog.omongstudio.com/posts/capcut-chatgpt-plugin-tutorial/): 영상 편집에 30분씩 쓰던 작업을 3분으로 줄이는 실전 워크플로우. CapCut을 ChatGPT에 연결하는 1단계부터 클립 순서 지시, 타임라인 미리보기 확인까지 실제 작업 화면과 함께 정리했습니다.
