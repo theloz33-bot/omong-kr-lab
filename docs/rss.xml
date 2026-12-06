@@ -6,7 +6,15 @@
   <atom:link href="https://blog.omongstudio.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>겨울철 습도 관리부터 원룸 촬영 세팅, AI 숏폼 외주 체크리스트까지. 직접 해보고 남은 것만 정리하는 생활·크리에이터 정보 블로그입니다.</description>
   <language>ko-KR</language>
-  <lastBuildDate>Sat, 05 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>가스·수도·택시까지 줄인상, 연말 고지서에 찍힌 숫자</title>
+    <link>https://blog.omongstudio.com/posts/year-end-public-utility-bill-hike/</link>
+    <guid isPermaLink="true">https://blog.omongstudio.com/posts/year-end-public-utility-bill-hike/</guid>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
+    <category>시사 4컷</category>
+    <description>충북 택시는 12월 19일부터 4,000원에서 4,700원으로, 용인 가정용 상수도는 12월 고지분부터 t당 460원에서 480원으로 오른다. 반대로 주택용 전기·도시가스는 아직 동결이다. 무엇이 오르고 무엇이 그대로인지 고지서 단위로 정리했다.</description>
+  </item>
   <item>
     <title>AI가 금을 녹였다, 비트코인 하루 10.7% 폭락</title>
     <link>https://blog.omongstudio.com/posts/ai-crypto-decryption-shock-bitcoin-crash/</link>
