@@ -36,7 +36,7 @@ video_poster: "/assets/capcut-chatgpt-demo-poster.jpg"
 
 ## 01. CapCut 연결: 프롬프트 복사와 계정 권한 허용
 
-먼저 [CapCut × ChatGPT 플러그인 공식 페이지](https://www.capcut.com/tools/capcut-x-codex?preview_id=7680487312291168273?utm_source=twitter&utm_medium=social)에서 설치용 프롬프트를 복사한다. 화면의 `Copy` 버튼만 누르면 바로 복사된다.
+먼저 [CapCut × ChatGPT 플러그인 공식 페이지](https://www.capcut.com/resource/how-to-use-capcut-in-chatgpt?utm_medium=social&utm_source=naver&utm_campaign=오몽라이프&AI연구소)에서 설치용 프롬프트를 복사한다. 화면의 `Copy` 버튼만 누르면 바로 복사된다.
 
 ![CapCut × ChatGPT 공식 안내 페이지에서 설치 프롬프트를 복사하는 화면](/assets/capcut-step1-prompt.png)
 
@@ -69,6 +69,6 @@ video_poster: "/assets/capcut-chatgpt-demo-poster.jpg"
 
 직접 타임라인을 클릭하며 컷을 맞추던 30분짜리 작업을 CapCut 플러그인의 자동 편집으로 3분 만에 초안까지 끝내 두면, 크리에이터는 오직 스토리와 디테일 완성도에만 집중할 수 있다.
 
-아이디어에서 첫 완성본까지 막힘없이 이어지는 작업 흐름을 경험해 보고 싶다면 [CapCut × ChatGPT 플러그인](https://www.capcut.com/tools/capcut-x-codex?preview_id=7680487312291168273?utm_source=twitter&utm_medium=social)을 연결해 첫 릴스 초안을 만들어 보길 권한다.
+아이디어에서 첫 완성본까지 막힘없이 이어지는 작업 흐름을 경험해 보고 싶다면 [CapCut × ChatGPT 플러그인](https://www.capcut.com/resource/how-to-use-capcut-in-chatgpt?utm_medium=social&utm_source=naver&utm_campaign=오몽라이프&AI연구소)을 연결해 첫 릴스 초안을 만들어 보길 권한다.
 
 #CapCutDidThat #CapCutWeb #ChatGPT #ChatGPT_Partner #CapCutKR2026 #AIContentCreation #AIVideoEditing
