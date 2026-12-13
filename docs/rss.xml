@@ -6,7 +6,15 @@
   <atom:link href="https://blog.omongstudio.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>겨울철 습도 관리부터 원룸 촬영 세팅, AI 숏폼 외주 체크리스트까지. 직접 해보고 남은 것만 정리하는 생활·크리에이터 정보 블로그입니다.</description>
   <language>ko-KR</language>
-  <lastBuildDate>Sat, 12 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>겨울 도어락, 갑자기 안 열리면 '배터리와 비상 전원'부터 — 추위에 먹통 될 때 점검 순서</title>
+    <link>https://blog.omongstudio.com/posts/winter-door-lock-battery-freeze/</link>
+    <guid isPermaLink="true">https://blog.omongstudio.com/posts/winter-door-lock-battery-freeze/</guid>
+    <pubDate>Sun, 13 Dec 2026 09:00:00 +0900</pubDate>
+    <category>생활 정보</category>
+    <description>추운 날 도어락 반응이 느리거나 안 열린다면 고장보다 배터리 약화부터 의심한다. 실내에 들어갈 수 없을 때는 설명서에 있는 비상 전원 단자를 쓰고, 문틀이 얼었을 때는 뜨거운 물 대신 천천히 녹인다. 배터리는 한파 전에 미리 갈아 두는 편이 안전하다.</description>
+  </item>
   <item>
     <title>겨울 난방, 한 방만 미지근하다면 온도보다 '분배기 밸브와 배관 공기'부터 — 방마다 고르게 데우는 점검 순서</title>
     <link>https://blog.omongstudio.com/posts/winter-heating-pipe-air-bleed/</link>
