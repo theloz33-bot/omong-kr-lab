@@ -6,7 +6,15 @@
   <atom:link href="https://blog.omongstudio.com/rss.xml" rel="self" type="application/rss+xml"/>
   <description>겨울철 습도 관리부터 원룸 촬영 세팅, AI 숏폼 외주 체크리스트까지. 직접 해보고 남은 것만 정리하는 생활·크리에이터 정보 블로그입니다.</description>
   <language>ko-KR</language>
-  <lastBuildDate>Sun, 13 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>난방 텐트, 고르기 전에 알아 둘 것 — 크기·소재 확인과 안전하게 쓰는 법</title>
+    <link>https://blog.omongstudio.com/posts/winter-heating-tent-guide/</link>
+    <guid isPermaLink="true">https://blog.omongstudio.com/posts/winter-heating-tent-guide/</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>생활 정보</category>
+    <description>난방 텐트는 방 전체가 아니라 잠자리 주변의 따뜻한 공기를 붙잡아 두는 도구다. 침대나 매트 크기에 맞는 제품을 고르고, 아침마다 열어 환기해 습기를 빼며, 안에서 쓰는 전열 기구는 설명서가 허용하는 것만 쓴다.</description>
+  </item>
   <item>
     <title>겨울 도어락, 갑자기 안 열리면 '배터리와 비상 전원'부터 — 추위에 먹통 될 때 점검 순서</title>
     <link>https://blog.omongstudio.com/posts/winter-door-lock-battery-freeze/</link>
